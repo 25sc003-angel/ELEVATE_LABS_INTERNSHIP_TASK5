@@ -1,0 +1,79 @@
+Network Traffic Analysis - Practical Report :
+
+Tool Used: Wireshark
+Network Interface: Wi-Fi
+Category: Networking / Cybersecurity
+Project Level: Beginner
+
+1. Introduction
+For this practical, I used Wireshark to capture and explore network traffic through my active Wi-Fi connection.
+The main purpose was to understand how data travels across a network and how different protocols contribute to communication between devices.
+
+2. Objectives
+->Capture live network traffic using Wireshark.
+->Identify different protocols in the captured traffic.
+->Understand the basic purpose of each protocol.
+->Explore packet information using display filters.
+->Get familiar with the structure of network packets.
+
+3. Tools Used
+Tool - Purpose
+Wireshark - Capturing and analyzing network packets
+Wi-Fi Interface - Capturing network traffic
+Web Browser - Generating web-related traffic
+
+4. Steps Performed
+5. Opened Wireshark and examined the available network interfaces.
+6. Selected the active Wi-Fi interface to begin packet capturing.
+7. Allowed Wireshark to collect network traffic.
+8. Applied display filters to separate different protocols.
+9. Explored TCP, HTTP, TLS and DNS traffic.
+10. Examined the protocol information displayed in individual packets.
+11. Protocols Identified
+
+During the capture, I explored the following four protocols:
+A. TCP (Transmission Control Protocol)
+Display Filter: tcp
+TCP is responsible for reliable data transmission between devices. I explored TCP packets to become familiar with how network connections and data communication are represented in Wireshark.
+B. HTTP (Hypertext Transfer Protocol)
+Display Filter: http
+HTTP is used for communication between web browsers and web servers. I explored HTTP traffic to understand how web-related requests and responses appear in packet captures.
+C. TLS (Transport Layer Security)
+Display Filter: tls
+TLS provides encryption for network communication. I explored TLS packets to understand how encrypted communication appears in Wireshark and how it differs from ordinary readable HTTP traffic.
+D. DNS (Domain Name System)
+Display Filter: dns
+DNS helps translate domain names into IP addresses. I explored DNS packets to understand how domain name queries and responses are represented during network communication.
+
+6. Packet Analysis
+I used Wireshark's packet list and packet details sections to explore the captured traffic.
+The main packet attributes I focused on were:
+->Protocol name
+->Source IP address
+->Destination IP address
+->Source and destination ports, where applicable
+->Packet information
+->Packet details
+
+7. Findings and Observations
+Through this practical, I was able to identify and explore four different protocols: TCP, HTTP, TLS and DNS.
+Using display filters made it easier to focus on individual protocols instead of going through the entire packet list.
+One important concept I explored was the difference between HTTP and TLS. HTTP traffic can expose readable application information, whereas TLS protects application data through encryption.
+Capture details:
+->Network interface used: Wi-Fi
+->Protocols explored: TCP, HTTP, TLS and DNS
+->Total packets captured: (To be added)
+->Capture duration: (To be added)
+->Interesting packet observation: (To be added after detailed inspection)
+
+8. Learning Outcomes
+->Gained practical experience with Wireshark.
+->Learned how to capture traffic through a Wi-Fi interface.
+->Became familiar with protocol-based display filters.
+->Explored four commonly used network protocols.
+->Understood the basic difference between encrypted and unencrypted web communication.
+->Developed a better understanding of packet analysis.
+
+9. Conclusion
+This practical gave me an opportunity to explore network traffic using Wireshark for the first time. Identifying TCP, HTTP, TLS and DNS helped me understand how different protocols work together during everyday network communication.
+It was a useful hands-on learning experience and a starting point for exploring more advanced network analysis and cybersecurity concepts.
