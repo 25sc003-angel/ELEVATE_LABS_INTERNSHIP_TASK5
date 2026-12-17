@@ -1,0 +1,38 @@
+Practical Workflow - Wireshark Network Traffic Analysis :
+
+Step 1: Opening Wireshark
+I opened Wireshark and checked the available network interfaces. I observed the different connections listed and identified the one currently being used for my internet connection.
+
+Step 2: Selecting the Wi-Fi Interface
+I selected my active Wi-Fi interface to capture the network traffic passing through it. Once the capture started, I could see packets appearing continuously in the Wireshark packet list.
+
+Step 3: Generating Network Traffic
+I allowed network activity to take place so that Wireshark could capture packets exchanged through my connection. This gave me traffic to explore and analyze.
+
+Step 4: Stopping the Capture
+After collecting network traffic, I stopped the capture to work with the packets that had been recorded.
+
+Step 5: Applying Display Filters
+I used Wireshark's display filter bar to separate specific types of network traffic. Instead of examining all the packets together, I filtered them individually using protocol names.
+The filters I used were:
+->tcp
+->http
+->tls
+->dns
+
+Step 6: Identifying Different Protocols
+I explored four different protocols in my capture:
+->TCP: Used for reliable communication and data transmission between devices.
+->HTTP: Used for communication between web browsers and web servers.
+->TLS: Helps secure communication by encrypting data.
+->DNS: Helps resolve domain names into their corresponding IP addresses.
+
+Step 7: Examining Captured Packets
+I explored the packet list and used the packet details section to understand how information is displayed in Wireshark. This introduced me to packet-level analysis and the different details associated with network communication.
+
+Step 8: Saving the Capture
+(Add the filename and format used after saving your capture.)
+
+Step 9: Reviewing the Practical
+After exploring the different protocols, I reviewed what I had learned from the capture. This practical helped me understand how network traffic can be monitored, filtered and examined using Wireshark.
+
